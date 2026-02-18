@@ -1,0 +1,11 @@
+solcore
+pvlib
+pvmismatch
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+streamlit
+scipy
+customtkinter
